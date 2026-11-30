@@ -1,0 +1,148 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #20232a;
+    margin: 0;
+    padding: 32px 16px;
+}
+
+.halaman {
+    max-width: 760px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 28px 32px 36px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 24px;
+}
+
+h2 {
+    font-size: 19px;
+    margin: 28px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #d8dee6;
+}
+
+.tabel-metrik {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.tabel-metrik caption {
+    caption-side: bottom;
+    padding-top: 8px;
+    font-size: 13px;
+    color: #5b6470;
+    text-align: left;
+}
+
+.tabel-metrik th,
+.tabel-metrik td {
+    padding: 10px 12px;
+    border: 1px solid #d0d6de;
+    text-align: center;
+}
+
+.tabel-metrik thead th {
+    background-color: #2f5d8a;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.tabel-metrik tbody th {
+    text-align: left;
+    background-color: #eef1f5;
+}
+
+#model-terbaik th,
+#model-terbaik td {
+    background-color: #d7f2d9;
+    font-weight: bold;
+}
+
+.sorot {
+    background-color: #ffe680;
+    font-style: italic;
+    white-space: nowrap;
+}
+
+.kesimpulan {
+    padding-left: 22px;
+    line-height: 1.7;
+}
+
+.kotak-form {
+    background-color: #eceff3;
+    padding: 20px 22px;
+    margin: 22px 0 18px;
+    border-radius: 6px;
+    line-height: 1.6;
+}
+
+.baris-form {
+    margin-bottom: 14px;
+}
+
+.baris-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.baris-form input,
+.baris-form select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #c3cad4;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+fieldset {
+    border: 1px solid #c3cad4;
+    border-radius: 4px;
+    margin: 0 0 14px;
+    padding: 10px 14px 14px;
+}
+
+legend {
+    font-weight: 600;
+    padding: 0 6px;
+}
+
+.pilihan {
+    margin-right: 16px;
+}
+
+.aksi-form {
+    display: flex;
+    gap: 10px;
+}
+
+.aksi-form button {
+    padding: 9px 18px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    background-color: #2f5d8a;
+    color: #ffffff;
+}
+
+.aksi-form button[type="reset"] {
+    background-color: #8b949e;
+}
+
+.hasil {
+    font-family: Consolas, monospace;
+    background-color: #f0f3f7;
+    border-left: 4px solid #2f5d8a;
+    padding: 10px 14px;
+    margin: 8px 0;
+}
