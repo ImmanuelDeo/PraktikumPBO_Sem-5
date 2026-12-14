@@ -12,16 +12,20 @@ Silakan ganti teks di dalam kurung siku dengan identitas Anda:
 Repositori ini disusun berdasarkan modul praktikum (Modul 1 hingga Modul 15). Untuk pengumpulan tugas, beberapa modul digabung ke dalam satu folder minggu:
 
 ```text
-├── minggu-12/                      # pengumpulan minggu 12: Modul 11 + Modul 12
-│   ├── Modul11-12_<NIM>_<Nama>.pdf
-│   ├── code/modul-11/              # HTML, CSS, JavaScript
-│   ├── code/modul-12/              # JSP, Servlet, JDBC (Maven webapp)
-│   └── docs/img/
-├── minggu-13/                      # pengumpulan minggu 13: Modul 13 (JDBC part 2)
-│   ├── Modul13_<NIM>_<Nama>.pdf
-│   ├── code/guided/
-│   ├── code/unguided/
-│   └── docs/img/
+├── minggu 12/                      # pengumpulan minggu 12: Modul 11 + Modul 12
+│   ├── docs/
+│   │   ├── Modul11-12_<NIM>_<Nama>.pdf
+│   │   └── img/
+│   └── project/
+│       ├── modul-11/               # HTML, CSS, JavaScript
+│       └── modul-12/               # JSP, Servlet, JDBC (Maven webapp)
+├── minggu 13/                      # pengumpulan minggu 13: Modul 13 (JDBC part 2)
+│   ├── docs/
+│   │   ├── Modul13_<NIM>_<Nama>.pdf
+│   │   └── img/
+│   └── project/
+│       ├── guided/
+│       └── unguided/
 ```
 
 Secara umum, struktur folder di dalam setiap modul (bahan panduan dan arsip) adalah sebagai berikut:
