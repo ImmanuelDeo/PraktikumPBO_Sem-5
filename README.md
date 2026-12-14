@@ -14,15 +14,13 @@ Repositori ini disusun berdasarkan modul praktikum (Modul 1 hingga Modul 15). Un
 ```text
 ├── minggu 12/                      # pengumpulan minggu 12: Modul 11 + Modul 12
 │   ├── docs/
-│   │   ├── Modul11-12_<NIM>_<Nama>.pdf
-│   │   └── img/
+│   │   └── Modul12_<NIM>_<Nama>.pdf
 │   └── project/
 │       ├── modul-11/               # HTML, CSS, JavaScript
 │       └── modul-12/               # JSP, Servlet, JDBC (Maven webapp)
 ├── minggu 13/                      # pengumpulan minggu 13: Modul 13 (JDBC part 2)
 │   ├── docs/
-│   │   ├── Modul13_<NIM>_<Nama>.pdf
-│   │   └── img/
+│   │   └── Modul13_<NIM>_<Nama>.pdf
 │   └── project/
 │       ├── guided/
 │       └── unguided/

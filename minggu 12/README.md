@@ -7,8 +7,7 @@ Satu laporan untuk dua modul, sesuai instruksi asisten praktikum: HTML/CSS/JavaS
 ```text
 minggu 12/
 ├── docs/
-│   ├── Modul11-12_103132430001_ImmanuelRadityaDeo.pdf   # laporan yang dikumpulkan
-│   └── img/                                             # screenshot bukti eksekusi
+│   └── Modul12_103132430001_ImmanuelRadityaDeo.pdf   # laporan yang dikumpulkan
 └── project/
     ├── modul-11/       # HTML, CSS, JavaScript
     │   ├── guided/     # index.html, script.js, img/bromo.jpg

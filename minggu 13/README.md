@@ -7,8 +7,7 @@ Latihan terbimbing melanjutkan project Modul 12 (tambah update dan delete), dita
 ```text
 minggu 13/
 ├── docs/
-│   ├── Modul13_103132430001_ImmanuelRadityaDeo.pdf   # laporan yang dikumpulkan
-│   └── img/                                          # screenshot bukti eksekusi
+│   └── Modul13_103132430001_ImmanuelRadityaDeo.pdf   # laporan yang dikumpulkan
 └── project/
     ├── guided/      # modul13.war  — daftar, tambah, update, delete barang
     └── unguided/    # modul13u.war — CRUD + statistik tabel eksperimen
